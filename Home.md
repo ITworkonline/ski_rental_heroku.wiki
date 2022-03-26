@@ -1,8 +1,12 @@
-# Project Description
-What is your project all about? What are you trying to achieve?
+# Project Overview
 
-What technologies are you using?
+## Project Description
+This goal of this project is to create a website that offers ski equipment rental services. By logging on to this site as a customer, the user can browse through the ski equipment in stock and easily rent/return them; By accessing the site as an administrator/manager, the user can check rental records and remove broken equipment in a timely manner.
 
-How are you deploying your system?
+## Technologies We Are Using
+We are using [Slack](https://app.slack.com/client/T02UJ38921F/C035A6AKXQU)(for team communication), [GitHub](https://github.com/ITworkonline/ski_rental_heroku) (for code storage), and [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2557192) (for task management) for this project.
 
-What design decisions have you made?
+## System Deployment
+We are deploying our system on [Heroku](https://flask-deploy-ski.herokuapp.com/).
+
+## Design Decisions
