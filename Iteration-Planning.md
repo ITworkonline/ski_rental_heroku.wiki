@@ -36,3 +36,7 @@
 |Task|Velocity|
 |:---|:---:|
 |||
+
+
+## Burndown Chart
+![image](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/Burndown_HW5.png)
