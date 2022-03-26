@@ -1,5 +1,45 @@
-What processes are you using to coordinate your team?
+## Processes We Use to Coordinate Our Team
 
-How is work distributed across the team? 
+Pivotal Tracker, Slack
 
+## Work Distributed Across the Team
 Who is doing what for each iteration?
+### Iteration 1 (3/14 - 3/20)
+|Name|Task|
+|:---|:---:|
+|Jie Wang||
+|Sitong Lu||
+|Yifan Chen||
+|Yvonne Liu||
+
+### Iteration 2 (4/4 - 4/10)
+|Name|Task|
+|:---|:---:|
+|Jie Wang||
+|Sitong Lu||
+|Yifan Chen||
+|Yvonne Liu||
+
+### Iteration 3 (4/11 - 4/17)
+|Name|Task|
+|:---|:---:|
+|Jie Wang||
+|Sitong Lu||
+|Yifan Chen||
+|Yvonne Liu||
+
+### Iteration 4 (4/18 - 4/24)
+|Name|Task|
+|:---|:---:|
+|Jie Wang||
+|Sitong Lu||
+|Yifan Chen||
+|Yvonne Liu||
+
+### Iteration 5 (4/25 - 5/1)
+|Name|Task|
+|:---|:---:|
+|Jie Wang||
+|Sitong Lu||
+|Yifan Chen||
+|Yvonne Liu||
