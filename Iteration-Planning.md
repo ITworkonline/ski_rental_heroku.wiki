@@ -21,10 +21,10 @@
 #### Work Distributed
 |Name|Task|
 |:---|:---:|
-|Jie Wang|Essay 1, Essay Review, Login Page, Database|
-|Sitong Lu|Essay 1, Essay Review, Pivotal Tracker Setup, Wiki Page Setup|
-|Yifan Chen|Essay Review|
-|Yvonne Liu|Essay 1, Essay Review|
+|Jie Wang|Essay 3, Login Page, Database|
+|Sitong Lu|Essay 3, Pivotal Tracker Setup, Wiki Page Setup|
+|Yifan Chen|Essay 3|
+|Yvonne Liu|Essay 3, Essay Review|
 
 ### Iteration 2 (3/28 - 4/3)
 |Task|Velocity|
@@ -34,8 +34,8 @@
 #### Work Distributed
 |Name|Task|
 |:---|:---:|
-|Jie Wang||
-|Sitong Lu||
+|Jie Wang|Essay 4|
+|Sitong Lu|Wiki Page Setup|
 |Yifan Chen||
 |Yvonne Liu||
 
