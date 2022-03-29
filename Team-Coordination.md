@@ -12,7 +12,7 @@ Who is doing what for each iteration?
 |Yifan Chen||
 |Yvonne Liu||
 
-### Iteration 2 (4/4 - 4/10)
+### Iteration 2 (3/28 - 4/3)
 |Name|Task|
 |:---|:---:|
 |Jie Wang||
@@ -20,7 +20,7 @@ Who is doing what for each iteration?
 |Yifan Chen||
 |Yvonne Liu||
 
-### Iteration 3 (4/11 - 4/17)
+### Iteration 3 (4/4 - 4/10)
 |Name|Task|
 |:---|:---:|
 |Jie Wang||
@@ -28,7 +28,7 @@ Who is doing what for each iteration?
 |Yifan Chen||
 |Yvonne Liu||
 
-### Iteration 4 (4/18 - 4/24)
+### Iteration 4 (4/11 - 4/17)
 |Name|Task|
 |:---|:---:|
 |Jie Wang||
@@ -36,7 +36,15 @@ Who is doing what for each iteration?
 |Yifan Chen||
 |Yvonne Liu||
 
-### Iteration 5 (4/25 - 5/1)
+### Iteration 5 (4/18 - 4/24)
+|Name|Task|
+|:---|:---:|
+|Jie Wang||
+|Sitong Lu||
+|Yifan Chen||
+|Yvonne Liu||
+
+### Iteration 6 (4/25 - 5/1)
 |Name|Task|
 |:---|:---:|
 |Jie Wang||
