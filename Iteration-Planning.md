@@ -18,27 +18,75 @@
 |Login Page|6|
 |Database|3|
 
+Work Distributed
+|Name|Task|
+|:---|:---:|
+|Jie Wang||
+|Sitong Lu||
+|Yifan Chen||
+|Yvonne Liu||
+
 ### Iteration 2 (3/28 - 4/3)
 |Task|Velocity|
 |:---|:---:|
 |Database|2|
+
+Work Distributed
+|Name|Task|
+|:---|:---:|
+|Jie Wang||
+|Sitong Lu||
+|Yifan Chen||
+|Yvonne Liu||
 
 ### Iteration 3 (4/4 - 4/10)
 |Task|Velocity|
 |:---|:---:|
 |||
 
+Work Distributed
+|Name|Task|
+|:---|:---:|
+|Jie Wang||
+|Sitong Lu||
+|Yifan Chen||
+|Yvonne Liu||
+
 ### Iteration 4 (4/11 - 4/17)
 |Task|Velocity|
 |:---|:---:|
 |||
+
+Work Distributed
+|Name|Task|
+|:---|:---:|
+|Jie Wang||
+|Sitong Lu||
+|Yifan Chen||
+|Yvonne Liu||
 
 ### Iteration 5 (4/18 - 4/24)
 |Task|Velocity|
 |:---|:---:|
 |||
 
+Work Distributed
+|Name|Task|
+|:---|:---:|
+|Jie Wang||
+|Sitong Lu||
+|Yifan Chen||
+|Yvonne Liu||
+
 ### Iteration 6 (4/25 - 5/1)
 |Task|Velocity|
 |:---|:---:|
 |||
+
+Work Distributed
+|Name|Task|
+|:---|:---:|
+|Jie Wang||
+|Sitong Lu||
+|Yifan Chen||
+|Yvonne Liu||
