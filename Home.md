@@ -10,4 +10,5 @@ We are using [Slack](https://app.slack.com/client/T02UJ38921F/C035A6AKXQU) (for 
 We are deploying our system on [Heroku](https://flask-deploy-ski.herokuapp.com/).
 
 ## Design Decisions
-We will be using two databases.
+* Framework (Flask): We considered to use Django first. Because it's a famous framework to design a full stack project. But after comparing with Flask, we choose Flask as our framework. It's a lite version of Django. Since our project won't be really complicated, Flask should be enough. 
+* Database (Flask-Sqlalchemy): At the beginning of design, we want to use flask-mysql. But it seems the version of this package has no longer been updated. And there are some error when we tried to create two databases. So we decided to use Flask-Sqlalchemy as our ORM database. 
