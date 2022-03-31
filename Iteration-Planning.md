@@ -5,7 +5,7 @@
 |Iteration|Time Period|Predicted Velocity|Actual Velocity|Burndown Chart|
 |:---|:---|:---|:---|:---:|
 |1|3/14 - 3/20|6|9|[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/Burndown_HW5.png)|
-|2|3/28 - 4/3|9|10|[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/Burndown_HW5.png)|
+|2|3/28 - 4/3|9|10|[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/iteration2.png)|
 |3|4/4 - 4/10|10||[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/Burndown_HW5.png)|
 |4|4/11 - 4/17|||[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/Burndown_HW5.png)|
 |5|4/18 - 4/24|||[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/Burndown_HW5.png)|
