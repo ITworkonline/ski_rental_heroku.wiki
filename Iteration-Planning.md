@@ -37,7 +37,7 @@
 |Jie Wang|Essay 4|
 |Sitong Lu|Wiki Page Setup|
 |Yifan Chen||
-|Yvonne Liu||
+|Yvonne Liu|Essay Review, Wiki Edits|
 
 ### Iteration 3 (4/4 - 4/10)
 |Task|Velocity|
