@@ -34,10 +34,10 @@
 #### Work Distributed
 |Name|Task|
 |:---|:---:|
-|Jie Wang|Essay 4|
-|Sitong Lu|Wiki Page Setup|
-|Yifan Chen||
-|Yvonne Liu|Essay Review, Wiki Edits|
+|Jie Wang|Essay 4, Database Setup, Customer/Manager Modes|
+|Sitong Lu|Wiki Page Setup, Database, Pivotal Tracker Updates|
+|Yifan Chen|Essay 4 Review|
+|Yvonne Liu|Essay 4 Review, Wiki Edits|
 
 ### Iteration 3 (4/4 - 4/10)
 |Task|Velocity|
