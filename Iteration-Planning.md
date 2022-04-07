@@ -56,7 +56,7 @@
 |Yifan Chen|Essay 5, Essay 5 Review, Wiki Edits|
 |Yvonne Liu|Essay 5, Essay 5 Review, Wiki Edits|
 
-### Testcases
+### Test Cases
 |Test|Description|Condition|
 |:---|:---|:---:|
 |Index Check|Create a route page and check if its statuscode == 200|Passed|
