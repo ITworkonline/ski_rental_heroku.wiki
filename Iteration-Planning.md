@@ -56,6 +56,16 @@
 |Yifan Chen|Essay 5, Essay 5 Review, Wiki Edits|
 |Yvonne Liu|Essay 5, Essay 5 Review, Wiki Edits|
 
+### Testcases
+please update your wiki documentation to highlight what tests have been created, how they are invoked, and what the current status of your test cases are at the end of your iteration. For instance, how many tests are currently passing and how many require more work before they can pass.
+|Test|Description|Condition|
+|:---|:---|:---:|
+|Index Check|Create a route page and check if its statuscode == 200|Passed|
+|User Check|Create a user in user database and check if his various information really exists in the database|Passed|
+|Ski Equipment Check|Create an equipment in equipment database and check if its various information really exists in the database|Passed|
+
+
+
 ### Iteration 4 (4/11 - 4/17)
 |Task|Velocity|
 |:---|:---:|
