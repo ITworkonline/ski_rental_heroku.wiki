@@ -57,7 +57,6 @@
 |Yvonne Liu|Essay 5, Essay 5 Review, Wiki Edits|
 
 ### Testcases
-please update your wiki documentation to highlight what tests have been created, how they are invoked, and what the current status of your test cases are at the end of your iteration. For instance, how many tests are currently passing and how many require more work before they can pass.
 |Test|Description|Condition|
 |:---|:---|:---:|
 |Index Check|Create a route page and check if its statuscode == 200|Passed|
