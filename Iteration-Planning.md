@@ -6,10 +6,10 @@
 |:---|:---|:---|:---|:---:|
 |1|3/14 - 3/20|6|9|[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/Burndown_HW5.png)|
 |2|3/28 - 4/3|9|10|[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/iteration2.png)|
-|3|4/4 - 4/10|10||[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/Burndown_HW5.png)|
-|4|4/11 - 4/17|||[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/Burndown_HW5.png)|
-|5|4/18 - 4/24|||[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/Burndown_HW5.png)|
-|6|4/25 - 5/1|||[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/Burndown_HW5.png)|
+|3|4/4 - 4/10|10|8|[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/iteration3.png)|
+|4|4/11 - 4/17|8||[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/iteration2.png)|
+|5|4/18 - 4/24|||[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/iteration2.png)|
+|6|4/25 - 5/1|||[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/iteration2.png)|
 
 ## Iteration Schedule
 ### Iteration 1 (3/14 - 3/20)
@@ -44,15 +44,17 @@
 ### Iteration 3 (4/4 - 4/10)
 |Task|Velocity|
 |:---|:---:|
-|||
+|Database Testcase|3|
+|UI|2|
+|Customer Mode|3|
 
 #### Work Distributed
 |Name|Task|
 |:---|:---:|
-|Jie Wang||
-|Sitong Lu||
-|Yifan Chen||
-|Yvonne Liu||
+|Jie Wang|Database Testcase, Customer Mode|
+|Sitong Lu|Database Testcase, Customer Mode, Essay 5|
+|Yifan Chen|Essay 5, Essay 5 Review, Wiki Edits|
+|Yvonne Liu|Essay 5, Essay 5 Review, Wiki Edits|
 
 ### Iteration 4 (4/11 - 4/17)
 |Task|Velocity|
