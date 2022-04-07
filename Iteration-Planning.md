@@ -60,8 +60,8 @@
 |Test|Description|Condition|
 |:---|:---|:---:|
 |Index Check|Create a route page and check if its statuscode == 200|Passed|
-|User Check|Create a user in user database and check if his various information really exists in the database|Passed|
-|Ski Equipment Check|Create an equipment in equipment database and check if its various information really exists in the database|Passed|
+|User Check|Create a user in model and check if his various information really exists|Passed|
+|Ski Equipment Check|Create an equipment in model and check if its various information really exists|Passed|
 
 
 
