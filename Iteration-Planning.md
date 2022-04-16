@@ -75,7 +75,7 @@
 |Name|Task|
 |:---|:---:|
 |Jie Wang|Manager Mode, Essay 6|
-|Sitong Lu|Wiki Updates, Pivotal Updates|
+|Sitong Lu|Wiki Updates, Pivotal Updates, Essay 6 Review|
 |Yifan Chen|Essay 6 Review|
 |Yvonne Liu|Essay 6, Essay 6 Review|
 
