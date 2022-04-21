@@ -8,8 +8,8 @@
 |2|3/28 - 4/3|9|10|[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/iteration2.png)|
 |3|4/4 - 4/10|10|8|[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/iteration3.png)|
 |4|4/11 - 4/17|8|6|[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/iteration4.png)|
-|5|4/18 - 4/24|6||[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/iteration2.png)|
-|6|4/25 - 5/1|||[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/iteration2.png)|
+|5|4/18 - 4/24|6|6|[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/iteration5.png)|
+|6|4/25 - 5/1|6||[Burndown Chart](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/iteration6.png)|
 
 ## Iteration Schedule
 ### Iteration 1 (3/14 - 3/20)
@@ -82,15 +82,16 @@
 ### Iteration 5 (4/18 - 4/24)
 |Task|Velocity|
 |:---|:---:|
-|||
+|Customer Mode|4|
+|Manager Mode|2|
 
 #### Work Distributed
 |Name|Task|
 |:---|:---:|
-|Jie Wang||
-|Sitong Lu||
-|Yifan Chen||
-|Yvonne Liu||
+|Jie Wang|Manager Mode, Customer Mode, Essay 7|
+|Sitong Lu|Manager Mode, Essay 7 Review|
+|Yifan Chen|Essay 7 Review|
+|Yvonne Liu|Customer Mode, Essay 7, Essay 7 Review|
 
 ### Iteration 6 (4/25 - 5/1)
 |Task|Velocity|
