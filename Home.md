@@ -14,6 +14,9 @@ We are deploying our system on [Heroku](https://flask-deploy-ski.herokuapp.com/)
 * Database (Flask-Sqlalchemy): At the beginning of design, we want to use flask-mysql. But it seems the version of this package has no longer been updated. And there are some error when we tried to create two databases. So we decided to use Flask-Sqlalchemy as our ORM database. 
 
 ## Design Details
-Here's the architecture diagram of our project:
+Here's the high architecture diagram of our project:
 ![diagram](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/Architecture_Diagram.png)
+Together with the "low" architecture diagram:
+![low diagram](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/Low_Architecture_Diagram.png)
+
 In general, our group
