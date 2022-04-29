@@ -19,4 +19,4 @@ Here's the high architecture diagram of our project:
 Together with the "low" architecture diagram:
 ![low diagram](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/Low_Architecture_Diagram.png)
 
-In general, our group
+In general, our group used SQLAlchemy database for storing all the ski equipment. This db was linked to the Flask APP (and it connects to the SMTP server for accessing permission for sending all kinds of verification emails to the user) for handling all the CRUD-related process. By connecting the Flask APP with the GitHub repo, which later pushes the code to Heroku through continuous integration, we finished delivering this project from locally runnable to accessible through an URL that can be accessed by every single person.
