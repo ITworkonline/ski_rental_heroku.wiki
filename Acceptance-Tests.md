@@ -1,5 +1,7 @@
 # Introduction
-Generally speaking, acceptance tests can be performed in three types of tests: *White Box Testing*, *Black Box Testing*, and *Grey Box Testing*. We executed each test as documented below:
+Generally speaking, acceptance tests can be performed in three types of tests: *White Box Testing*, *Black Box Testing*, and *Grey Box Testing*. 
+
+We selected our housemates and friends to perform the test, as they could all be considered potential users of our project. We executed each test as documented below:
 
 ## White Box Testing
 
