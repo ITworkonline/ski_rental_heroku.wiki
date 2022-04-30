@@ -40,7 +40,7 @@ For this test, we summarize the actual issues that need to be modified as follow
 
 - The database for storing ski equipment cannot find equipment manufactured by Black Crows that can be rented to users.
 
-- The incorrect display of the warning message seems to prove that the page associated with Black Crow is not displayed correctly and that the space character is incorrectly replaced with an underscore sign.
+- The incorrect display of the warning message seems to prove that the page associated with Black Crows is not displayed correctly and that the space character is incorrectly replaced with an underscore sign.
 
 ### Manager Mode
 
@@ -73,9 +73,22 @@ We designed the following process based on the information collected in the blac
 2. Enter `python run.py` in the terminal
 3. Click on the link appeared on the terminal window
 4. Enter the Customer Mode
-5. Click on Black Crow icon to view its rentable equipment
+5. Click on Black Crows icon to view its rentable equipment
 6. Go back to PyCharm and check the route at this step
 
 We found that the system was trying to direct to the following path:
 
-![path](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/path.png "The current path in the system")
+![path](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/path.png "The current path in the system.")
+
+We asked the user to go to the customer.html file in the project and noticed the following code:
+
+```
+<a href=/customer/Black_Crows>
+                <button class="btn btn-secondary" style="height:50px;width:100px;margin:15px">
+                Black Crows</button>
+</a>
+```
+
+We did some research and found that the way for asking the page to read a space is not by using `_` but by using `%20`. We replaced `_` by `%20` and ran the test again. Now the system can read the data relates to Black Crows properly and display its corresponding records:
+
+![balck crows](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/page.png "The page that is working in the right way.")
