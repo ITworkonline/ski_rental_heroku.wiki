@@ -40,7 +40,7 @@ For this test, we summarize the actual issues that need to be modified as follow
 
 - The database for storing ski equipment cannot find equipment manufactured by Black Crows that can be rented to users.
 
-- The incorrect display of the warning message seems to prove that the page associated with Black Crows is not displayed correctly and that the space character is incorrectly replaced with an underscore sign.
+- The incorrect display of the warning message seems to prove that the page associated with Black Crows is not displayed correctly and that the spacing character is incorrectly replaced with an underscore sign.
 
 ### Manager Mode
 
@@ -69,6 +69,8 @@ Fortunately, this is the only error found by users in Manager Mode's tests. Ther
 
 We designed the following process based on the information collected in the black box tests. This time, we asked the user to run a system that was hosted locally so that the user could have a bit of insight into the architecture of the system even though they don't have any coding-related knowledge.
 
+### Spacing-Related Issue
+
 1. Open PyCharm and load the project
 2. Enter `python run.py` in the terminal
 3. Click on the link appeared on the terminal window
@@ -89,11 +91,11 @@ We asked the user to go to the customer.html file in the project and noticed the
 </a>
 ```
 
-We did some research and found that the way for asking the page to read a space is not by using `_` but by using `%20`. We replaced `_` by `%20` and ran the test again. Now the system can read the data relates to Black Crows properly and display its corresponding records:
+We did some research and found that the way for asking the page to read a spacing is not by using `_` but by using `%20`. We replaced `_` by `%20` and ran the test again. Now the system can read the data relates to Black Crows properly and display its corresponding records:
 
 ![balck crows](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/page.png "The page that is working in the right way.")
 
-We quickly found out all the space-related issues, fixed them and pushed the [commit](https://github.com/ITworkonline/ski_rental_heroku/commit/e0ef65aa9f9e6f20ca6aa8dd9533fe93337a266d) to the main branch:
+We quickly found out all the spacing-related issues, fixed them and pushed the [commit](https://github.com/ITworkonline/ski_rental_heroku/commit/e0ef65aa9f9e6f20ca6aa8dd9533fe93337a266d) to the main branch:
 
 ![fixed](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/fix.png "The commit that contains this fix.")
 
