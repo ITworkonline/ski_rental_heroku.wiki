@@ -25,9 +25,7 @@ Based on the structure of the system we designed, we asked users to follow the f
 
 Every step went smoothly, the program did not crash, and there was no confusion among users about the messages that appeared on the screen. However, we noticed that when renting Black Crows brand equipment, the program only returns the message *"No Black_Crows available right now, please choose other brands or contact with the manager"* to the user.
 
-(The following picture is showing the warning message that is presented correctly after we found the problem and fixed it.)
-
-![warning message](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/warning.png "The warning message that was presented correctly after we found and fixed the problem.")
+![warning message](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/warning_message.png "The warning message that was presented")
 
 This is normal for users, because it just means that the brand does not have equipment that can be rented at the moment. However, we as programmer for this project know that we have created some Black Crows equipment that are available for rent during the pre-test, not to mention the warning message itself is displaying the brand name as **"Black_Crows"** instead of **"Black Crows"**.
 
@@ -79,3 +77,5 @@ We designed the following process based on the information collected in the blac
 6. Go back to PyCharm and check the route at this step
 
 We found that the system was trying to direct to the following path:
+
+![path](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/path.png "The current path in the system")
