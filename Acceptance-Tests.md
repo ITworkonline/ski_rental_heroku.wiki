@@ -9,7 +9,11 @@ Since we started acceptance tests a little bit late and our user has no coding-r
 
 ## Black Box Testing
 
+We designed separate test scenarios based on the two modes provided by the webpage: customer mode and manager mode:
 
+### Customer Mode
+
+### Manager Mode
 
 ## Grey Box Testing
 
