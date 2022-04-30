@@ -13,7 +13,9 @@ We designed separate test scenarios based on the two modes provided by the webpa
 
 ### Customer Mode
 
-Based on the structure of the system we designed, we asked users to follow the following steps to test it: *register an account -> log in -> enter the Customer Mode -> browse a few brands at random -> choose ski equipment to rent from the brands that still contain rentable equipment -> logout -> enter the url that links to one of the rental pages to check if the user can actually rent equipment even without an account (which should not happen at all).*
+Based on the structure of the system we designed, we asked users to follow the following steps to test it: 
+
+*Register an account -> Log in -> Enter the Customer Mode -> browse a few brands at random -> Choose ski equipment to rent from the brands that still contain rentable equipment -> Logout -> Enter the URL that links to one of the rental pages to check if the user can actually rent equipment even without an account (which should not happen at all).*
 
 Every step went smoothly, the program did not crash, and there was no confusion among users about the messages that appeared on the screen. However, we noticed that when renting Black Crows brand equipment, the program only returns the message *"No Black_Crows available right now, please choose other brands or contact with the manager"* to the user.
 
@@ -38,7 +40,9 @@ For this test, we summarize the actual issues that need to be modified as follow
 
 ### Manager Mode
 
-Based on the structure of the system we designed, we asked users to follow the following steps to test it: *log in using the previously registered account -> enter the Manager Mode with provided password -> enter Statis page to check the total income of the specific ski brand -> enter Modify page to view and database that records all the ski equipment, whether they are rented or not -> add a new equipment -> go back to Customer Mode and check if that new equipment is rentable -> rent that equipment -> go back to Manager Mode and check if the database has been updated -> edit the same equipment's status to rentable -> go back to Customer Mode and check if that equipment is now back on list -> logout -> enter the url that links to the Manager Mode to check if the user can actually access Manager Mode without having an account or the extra code (which should not happen at all).*
+Based on the structure of the system we designed, we asked users to follow the following steps to test it: 
+
+*Log in using the previously registered account -> Enter the Manager Mode with provided password -> Enter Statis page to check the total income of the specific ski brand -> Enter Modify page to view and database that records all the ski equipment, whether they are rented or not -> Add a new equipment -> Go back to Customer Mode and check if that new equipment is rentable -> Rent that equipment -> Go back to Manager Mode and check if the database has been updated -> Edit the same equipment's status to rentable -> Go back to Customer Mode and check if that equipment is now back on list -> Logout -> Enter the URL that links to the Manager Mode to check if the user can actually access Manager Mode without having an account or the extra code (which should not happen at all).*
 
 ## Grey Box Testing
 
