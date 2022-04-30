@@ -9,7 +9,7 @@ Since we started acceptance tests a little bit late and our user has no coding-r
 
 ## Black Box Testing
 
-We designed separate test scenarios based on the two modes provided by the webpage: customer mode and manager mode:
+We designed separate test scenarios based on the two modes provided by the webpage: customer mode and manager mode (the system we used for this test was the one that has been hosted on Heroku so the user cannot see any code for it).
 
 ### Customer Mode
 
@@ -65,6 +65,17 @@ This time, even though the system didn't crash at any point, users pointed out p
 
 - Equipment produced by Black Crows can be added and modified into the database, but they cannot be found in Customer Mode in any case.
 
+Fortunately, this is the only error found by users in Manager Mode's tests. Therefore, we designed the next test specifically for this scenario.
+
 ## Grey Box Testing
 
-We designed the following tests based on the information collected in the black box tests:
+We designed the following process based on the information collected in the black box tests. This time, we asked the user to run a system that was hosted locally so that the user could have a bit of insight into the architecture of the system even though they don't have any coding-related knowledge.
+
+1. Open PyCharm and load the project
+2. Enter `python run.py` in the terminal
+3. Click on the link appeared on the terminal window
+4. Enter the Customer Mode
+5. Click on Black Crow icon to view its rentable equipment
+6. Go back to PyCharm and check the route at this step
+
+We found that the system was trying to direct to the following path:
