@@ -30,9 +30,14 @@ Apart from this problem, which has not been and will not be noticed, the errors 
 
 We did not accept these proposals. For the second point, we didn't add pages because we had already proven that the system had a database that could record data properly, and that was enough. For the first point, we didn't add an API because we didn't have the extra time to access another API and design an interface and operating logic for it, let alone actually have the system ask for real money from users.
 
+For this test, we summarize the actual issues that need to be modified as follows:
 
+- The database for storing ski equipment cannot find equipment manufactured by Black Crows that can be rented to users.
+
+- The incorrect display of the warning message seems to prove that the page associated with Black Crow is not displayed correctly and that the space character is incorrectly replaced with an underscore sign.
 
 ### Manager Mode
 
 ## Grey Box Testing
 
+We designed the following tests based on the information collected in the black box tests:
