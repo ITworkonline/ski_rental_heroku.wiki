@@ -92,3 +92,7 @@ We asked the user to go to the customer.html file in the project and noticed the
 We did some research and found that the way for asking the page to read a space is not by using `_` but by using `%20`. We replaced `_` by `%20` and ran the test again. Now the system can read the data relates to Black Crows properly and display its corresponding records:
 
 ![balck crows](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/page.png "The page that is working in the right way.")
+
+We quickly found out all the space-related issues, fixed them and pushed the commit to the main branch:
+
+![fixed](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/fix.png "The commit that contains this fix.")
