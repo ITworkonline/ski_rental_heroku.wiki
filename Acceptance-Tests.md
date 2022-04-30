@@ -59,7 +59,11 @@ Based on the structure of the system we designed, we asked users to follow the f
 9. Edit the same equipment's status to rentable
 10. Go back to Customer Mode and check if that equipment is now back on list
 11. Logout
-12. Enter the URL that links to the Manager Mode to check if the user can actually access Manager Mode without having an account or the extra code (which should not happen at all).
+12. Enter the URL that links to the Manager Mode to check if the user can actually access Manager Mode without having an account or the extra code (which should not happen at all)
+
+This time, even though the system didn't crash at any point, users pointed out problems they hadn't found in previous tests of Customer Mode, summarized as follows:
+
+- Equipment produced by Black Crows can be added and modified into the database, but they cannot be found in Customer Mode in any case.
 
 ## Grey Box Testing
 
