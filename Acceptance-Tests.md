@@ -93,6 +93,10 @@ We did some research and found that the way for asking the page to read a space 
 
 ![balck crows](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/page.png "The page that is working in the right way.")
 
-We quickly found out all the space-related issues, fixed them and pushed the commit to the main branch:
+We quickly found out all the space-related issues, fixed them and pushed the [commit](https://github.com/ITworkonline/ski_rental_heroku/commit/e0ef65aa9f9e6f20ca6aa8dd9533fe93337a266d) to the main branch:
 
 ![fixed](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/fix.png "The commit that contains this fix.")
+
+## Conclusion
+
+Through this series of tests, we only managed to find and correct one bug (though it was fatal enough to make it impossible for users to access equipment produced by Black Crows anyway), but it gave us hands-on experience with acceptance tests that we can carry over into various future program developments.
