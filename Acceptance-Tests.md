@@ -13,7 +13,7 @@ We designed separate test scenarios based on the two modes provided by the webpa
 
 ### Customer Mode
 
-Based on the structure of the system we designed, we asked users to follow the following steps to test it: register an account -> log in -> enter the customer mode -> browse a few brands at random -> choose ski equipment to rent from the brands that still contain rentable equipment.
+Based on the structure of the system we designed, we asked users to follow the following steps to test it: register an account -> log in -> enter the customer mode -> browse a few brands at random -> choose ski equipment to rent from the brands that still contain rentable equipment -> logout -> enter the url that links to one of the rental pages to check if the user can actually rent equipment even without an account (which should not happen at all).
 
 Every step went smoothly, the program did not crash, and there was no confusion among users about the messages that appeared on the screen. However, we noticed that when renting Black Crows brand equipment, the program only returns the message *"No Black_Crows available right now, please choose other brands or contact with the manager"* to the user.
 
@@ -22,6 +22,15 @@ Every step went smoothly, the program did not crash, and there was no confusion 
 ![warning message](https://github.com/ITworkonline/ski_rental_heroku/blob/main/pics/warning.png "The warning message that was presented correctly after we found and fixed the problem.")
 
 This is normal for users, because it just means that the brand does not have equipment that can be rented at the moment. However, we as programmer for this project know that we have created some Black Crows equipment that are available for rent during the pre-test, not to mention the warning message itself is displaying the brand name as **"Black_Crows"** instead of **"Black Crows"**.
+
+Apart from this problem, which has not been and will not be noticed, the errors pointed out by users (at least one of the users calls them "errors") can be roughly summarized as follows:
+
+- This system lacks an API to access PayPal or other financial services to make the rental checkout page more formal.
+- This system lacks a page that allows users to change their password and email address for a second time.
+
+We did not accept these proposals. For the second point, we didn't add pages because we had already proven that the system had a database that could record data properly, and that was enough. For the first point, we didn't add an API because we didn't have the extra time to access another API and design an interface and operating logic for it, let alone actually have the system ask for real money from users.
+
+
 
 ### Manager Mode
 
